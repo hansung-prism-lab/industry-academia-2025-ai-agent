@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.build/
+
+# Virtual envs
+.venv/
+.env
+
+# VCS
+.git/
+.gitignore
+
+# OS
+.DS_Store
+
+# Node leftovers (if any)
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Local data
+app/chroma_collections/
+app/documents/
+
+# Caches
+.cache/
+.mypy_cache/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/

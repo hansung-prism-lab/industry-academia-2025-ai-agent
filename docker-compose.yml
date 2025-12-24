@@ -1,0 +1,16 @@
+version: "3.9"
+services:
+  sw-agent:
+    build: .
+    container_name: sw-agent
+    ports:
+      - "8000:8000"
+    environment:
+      # Provide your OpenAI API key at runtime or via .env file
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - OPENAI_CHAT_MODEL=${OPENAI_CHAT_MODEL:-gpt-4o}
+      - OPENAI_EMBED_MODEL=${OPENAI_EMBED_MODEL:-text-embedding-3-large}
+    volumes:
+      - ./app/chroma_collections:/app/app/chroma_collections
+      - ./app/documents:/app/app/documents
+    restart: unless-stopped
